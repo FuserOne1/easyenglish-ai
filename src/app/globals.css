@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS Variables для темизации */
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+/* Тема по умолчанию - Ocean */
+[data-theme="ocean"] {
+  --background: 210 100% 97%;
+  --foreground: 210 50% 10%;
+  --primary: 200 100% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 190 80% 50%;
+  --secondary-foreground: 0 0% 100%;
+  --accent: 180 70% 45%;
+  --accent-foreground: 0 0% 100%;
+  --muted: 210 40% 90%;
+  --muted-foreground: 210 20% 40%;
+  --card: 0 0% 100%;
+  --card-foreground: 210 50% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 210 50% 10%;
+  --destructive: 0 85% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 210 30% 85%;
+  --input: 210 30% 85%;
+  --ring: 200 100% 45%;
+  --radius: 0.75rem;
+}
+
+[data-theme="forest"] {
+  --background: 140 50% 97%;
+  --foreground: 140 40% 10%;
+  --primary: 145 70% 35%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 150 60% 45%;
+  --secondary-foreground: 0 0% 100%;
+  --accent: 135 65% 40%;
+  --accent-foreground: 0 0% 100%;
+  --muted: 140 30% 90%;
+  --muted-foreground: 140 20% 35%;
+  --card: 0 0% 100%;
+  --card-foreground: 140 40% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 140 40% 10%;
+  --destructive: 0 85% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 140 25% 85%;
+  --input: 140 25% 85%;
+  --ring: 145 70% 35%;
+  --radius: 0.75rem;
+}
+
+[data-theme="sunset"] {
+  --background: 30 50% 97%;
+  --foreground: 30 40% 15%;
+  --primary: 25 90% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 340 80% 60%;
+  --secondary-foreground: 0 0% 100%;
+  --accent: 15 85% 50%;
+  --accent-foreground: 0 0% 100%;
+  --muted: 30 30% 90%;
+  --muted-foreground: 30 20% 40%;
+  --card: 0 0% 100%;
+  --card-foreground: 30 40% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 30 40% 15%;
+  --destructive: 0 85% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 30 25% 85%;
+  --input: 30 25% 85%;
+  --ring: 25 90% 55%;
+  --radius: 0.75rem;
+}
+
+[data-theme="midnight"] {
+  --background: 240 20% 8%;
+  --foreground: 240 10% 95%;
+  --primary: 230 80% 65%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 260 60% 55%;
+  --secondary-foreground: 0 0% 100%;
+  --accent: 280 70% 60%;
+  --accent-foreground: 0 0% 100%;
+  --muted: 240 15% 20%;
+  --muted-foreground: 240 10% 65%;
+  --card: 240 20% 12%;
+  --card-foreground: 240 10% 95%;
+  --popover: 240 20% 12%;
+  --popover-foreground: 240 10% 95%;
+  --destructive: 0 85% 65%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 240 15% 25%;
+  --input: 240 15% 25%;
+  --ring: 230 80% 65%;
+  --radius: 0.75rem;
+}
+
+[data-theme="minimal"] {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+  --primary: 0 0% 0%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 80%;
+  --secondary-foreground: 0 0% 0%;
+  --accent: 0 0% 60%;
+  --accent-foreground: 0 0% 100%;
+  --muted: 0 0% 95%;
+  --muted-foreground: 0 0% 45%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 10%;
+  --destructive: 0 85% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 90%;
+  --input: 0 0% 90%;
+  --ring: 0 0% 0%;
+  --radius: 0.5rem;
+}
+
+[data-theme="lavender"] {
+  --background: 270 40% 97%;
+  --foreground: 270 30% 15%;
+  --primary: 270 70% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 290 65% 60%;
+  --secondary-foreground: 0 0% 100%;
+  --accent: 260 60% 50%;
+  --accent-foreground: 0 0% 100%;
+  --muted: 270 25% 90%;
+  --muted-foreground: 270 15% 40%;
+  --card: 0 0% 100%;
+  --card-foreground: 270 30% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 270 30% 15%;
+  --destructive: 0 85% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 270 20% 88%;
+  --input: 270 20% 88%;
+  --ring: 270 70% 55%;
+  --radius: 0.75rem;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
